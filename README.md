@@ -8,6 +8,22 @@ Check a dry vocal recording locally before mixing. VoxFit measures levels, flags
 2. **Run the self-test on your own dry vocals and share the summary.** Label what you hear, then score VoxFit with [`tools/score_labels.py`](docs/labels.md). Post only the summary counts. No audio is needed.
 3. **Share ideas** about the detection methods or about v0.2, which is planned to compare a take against a reference song. Use the *Idea / suggestion* template or GitHub Discussions.
 
+## What it looks like
+
+The demo uses a synthetic test signal (CC0), not a human recording.
+
+![HTML report with verdict, next steps, player and full-scale clipping marked on the waveform](docs/images/02-html-report-top.png)
+
+The offline HTML report shows the verdict and next steps, then marks clipped passages on the waveform.
+
+![Terminal summary from voxfit check take.wav --lang en](docs/images/01-terminal-summary.png)
+
+The terminal summary lists the verdict, level measurements, clipping segments and passages to replay.
+
+![Possible plosives card with two marker colors and replay loops](docs/images/03-html-plosive-flags.png)
+
+The plosive card groups markers by impact strength so you can replay the stronger ones first.
+
 ## Check one take
 
 Use a raw take or export one vocal track with effects off. Use at least one second of mono or stereo audio. WAV (16/24/32-bit PCM or 32-bit float) and FLAC (16/24-bit) support 44.1, 48, 88.2 and 96 kHz. MP3 supports 22.05, 24, 32, 44.1 and 48 kHz. Very quiet takes can fall below the loudness gate.
