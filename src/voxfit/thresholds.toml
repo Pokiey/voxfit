@@ -1,0 +1,38 @@
+# Provisional thresholds. All levels are dBFS unless specified.
+# 40 dB means at most 1% of the louder channel's RMS amplitude.
+# Reserve mono advice for extreme imbalance, separate from analysis channel selection.
+quiet_channel_gap_db = 40
+full_scale_db = -0.01
+clip_gap_ms = 50
+clip_total_ms = 5
+clip_single_ms = 1
+plosive_hz = 150
+plosive_rise_db = 8
+plosive_floor_db = -36
+plosive_strong_db = -12
+flat_min_ms = 0.06
+flat_ratio = 0.395
+flat_min_db = -6.0
+true_peak_dbtp = 0.0
+dc_fraction = 0.005
+sibilance_ratio = 0.90
+sibilance_floor_db = -50.0
+burst_max_ms = 500
+# Post-detection grouping only.
+sibilance_merge_ms = 20
+noise_db = -72.0
+pop_link_ms = 50
+near_peak_db = -1.0
+near_fraction = 0.01
+near_pops_min = 10
+near_bass_db = 8.0
+snr_db = 35.0
+dry_seconds = 0.35
+wet_seconds = 0.85
+# Denoising advice only. Independent of the noise and background checks.
+denoise_light_db = -80
+denoise_medium_db = -70
+denoise_strong_db = -60
+denoise_light_snr = 60
+denoise_medium_snr = 45
+denoise_strong_snr = 35

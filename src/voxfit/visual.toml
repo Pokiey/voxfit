@@ -1,0 +1,2 @@
+# Longer recordings use a local file URL to bound the offline report size.
+embed_limit_seconds = 900

@@ -1,0 +1,21 @@
+VoxFit  WAV PCM_24  48000 Hz  1 ch  14.000 s
+Objective checks use signal measurements. Listening hints do not affect the verdict.
+✗ Check the source of the clipped passages before deciding on a retake.
+Next steps: 1. Check full-scale passages  2. Lower gain  3. Review 1 potentially audible plosives (0 others may be subtle after high-pass filtering)
+Check 1 plosive(s) overlapping clipping separately. A high-pass cannot repair clipping.
+1. For a mix or export, lower the export level, export again and recheck. For an original recording, retake the affected passages.
+2. Turn down the whole recording and lower the input gain next time.
+
+Measurements and recommendations
+● Sample peak 0.00 dBFS (M)
+● True peak 1.30 dBTP (M)
+✓ RMS  M -21.02 dBFS
+✓ Integrated loudness -20.67 LUFS
+✗ Full-scale clipping 1 event, 5.00 ms total (M), 1 segment(s)
+  4.200–4.205 s  M  5.00 ms total, longest 5.00 ms  ✗
+✓ Pause noise floor -82.4 dBFS, approximate SNR 62.8 dB. No noise reduction needed.
+
+Please listen
+· Possible plosives · 1
+  Tip: Estimated from impact strength, roughly half accurate, for reference only. Use a pop filter, sing off-axis or step back.
+  4.185–4.220 s  M  Drop 8.70 dB · Clipping overlap
