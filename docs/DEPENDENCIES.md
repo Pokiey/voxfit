@@ -1,6 +1,6 @@
-# VoxFit 0.1.0 dependencies and sources
+# VoxFit 0.1.x dependencies and sources
 
-This page covers the Windows x64 portable ZIP. "Verified" means the statement was checked against the shipped files: hashes, version strings, wheel metadata or upstream build records. "Not verified" means it was not checked or could not be checked. The ZIP includes license texts under `licenses/` and a copy of this page as `licenses/DEPENDENCIES.md`. Keep that folder with the program.
+This page covers the Windows x64 portable ZIP of VoxFit 0.1.0 and 0.1.1. Version 0.1.1 bundles the same runtime and libraries as 0.1.0, rebuilt from the same pinned packages. "Verified" means the statement was checked against the shipped files: hashes, version strings, wheel metadata or upstream build records. "Not verified" means it was not checked or could not be checked. The ZIP includes license texts under `licenses/` and a copy of this page as `licenses/DEPENDENCIES.md`. Keep that folder with the program.
 
 ## Build and runtime inventory
 
@@ -47,9 +47,9 @@ SoundFile loads the library at run time with `cffi` `dlopen` from `_internal/_so
 
 On the build host, the shipped DLL was replaced with `bin/sndfile.dll` from the official [libsndfile-1.2.2-win64.zip](https://github.com/libsndfile/libsndfile/releases/download/1.2.2/libsndfile-1.2.2-win64.zip). VoxFit ran `check` with JSON output successfully on a synthetic WAV and a synthetic MP3. With the DLL removed and no system libsndfile available, VoxFit fails to start the check. This shows that the DLL is the replaceable interface.
 
-### Sources and build recipes attached to the v0.1.0 release
+### Sources and build recipes attached to the releases
 
-The v0.1.0 GitHub Release page, which also hosts the Windows ZIP, has the corresponding LGPL sources and build recipes attached. `SHA256SUMS.txt` on that page lists the SHA-256 of every attachment.
+Each GitHub Release page that hosts a Windows ZIP (v0.1.0 and v0.1.1) has the corresponding LGPL sources and build recipes attached. The libsndfile DLL is unchanged in 0.1.1, so the same files are attached again, including the recipe archive under its original 0.1.0 name. `SHA256SUMS.txt` on that page lists the SHA-256 of every attachment.
 
 | Attachment | Contents |
 |---|---|

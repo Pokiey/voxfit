@@ -1,8 +1,20 @@
-# VoxFit 0.1.0
+# VoxFit 0.1.1
+
+## Download for Windows (no setup needed)
+
+**[Download voxfit-0.1.1-windows-x64.zip](https://github.com/Pokiey/voxfit/releases/latest/download/voxfit-0.1.1-windows-x64.zip)** (Windows 10 or 11, 64-bit). You do not need a GitHub account, Python or the command line.
+
+1. **Unzip.** Right-click the ZIP, choose *Extract All...* and open the extracted `voxfit` folder.
+2. **Double-click `Drag WAV here.bat` and pick a WAV, or drag a WAV onto it.** FLAC and MP3 also work, and you can choose several files at once.
+3. **Read the report.** It opens in your browser and is saved next to your audio with the full file name in front, for example `take.wav (VoxFit report).html`.
+
+VoxFit is not code-signed, so Windows may show *Windows protected your PC*. Click *More info*, then *Run anyway*. `README-FIRST.txt` in the ZIP explains this in English and Chinese, along with how to read the report. All versions are on the [Releases page](https://github.com/Pokiey/voxfit/releases).
+
+## About
 
 Check a dry vocal recording locally before mixing. VoxFit measures levels, flags recording problems and marks passages to replay. Get a terminal report in English or Chinese, structured JSON and an offline waveform player. It does not edit audio, compare reference tracks or export DAW presets.
 
-**This is an early release. We want your feedback.** VoxFit 0.1.0 is shared to get help and ideas, not as a finished product. The most useful contributions are:
+**This is an early release. We want your feedback.** VoxFit 0.1.x is shared to get help and ideas, not as a finished product. The most useful contributions are:
 
 1. **Report inaccurate detections.** Use the *Inaccurate detection* issue template for false alarms and missed problems.
 2. **Run the self-test on your own dry vocals and share the summary.** Label what you hear, then score VoxFit with [`tools/score_labels.py`](docs/labels.md). Post only the summary counts. No audio is needed.
@@ -28,12 +40,14 @@ The plosive card groups markers by impact strength so you can replay the stronge
 
 Use a raw take or export one vocal track with effects off. Use at least one second of mono or stereo audio. WAV (16/24/32-bit PCM or 32-bit float) and FLAC (16/24-bit) support 44.1, 48, 88.2 and 96 kHz. MP3 supports 22.05, 24, 32, 44.1 and 48 kHz. Very quiet takes can fall below the loudness gate.
 
-On Windows x64, extract the entire portable ZIP. Keep `_internal` alongside the executable. In PowerShell, replace `take.wav` with your file.
+The steps below are for advanced users. On Windows x64, extract the entire portable ZIP. Keep `_internal` alongside the executable. In PowerShell, replace `take.wav` with your file.
 
 ```powershell
 .\voxfit.exe check take.wav --lang en
 .\voxfit.exe check take.wav --json out/check.json --visual out/check.html --lang zh --detail
 ```
+
+The launcher runs `voxfit.exe drop FILE...`. For each WAV, FLAC or MP3 file it runs the same check as `check FILE --visual "FILE (VoxFit report).html"`, where the name keeps the extension (`take.wav (VoxFit report).html`). It saves the report next to the audio and opens it in the default browser. Checking the same file again replaces its earlier report. Any other existing file with that name is kept and a numbered name such as `take.wav (VoxFit report 2).html` is used. If the audio folder is not writable, the report goes to `VoxFit reports` in your user folder, where existing files are never replaced. `--lang` and `--detail` work as in `check`. Double-clicking the launcher or `voxfit.exe` in Explorer opens a standard Open dialog (multi-select; audio files or all files) and checks the chosen files; cancelling shows the help. Files dropped onto `voxfit.exe` itself get the same treatment, and its window waits for Enter. This applies only when Explorer started it, so scripts and terminal use are unchanged. The launcher appends a line per run and any errors to `VoxFit-log.txt` next to it (or in `%TEMP%`). The log contains local file paths.
 
 To install from a source checkout with Python 3.12, run these commands from the project root.
 
